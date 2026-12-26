@@ -1,0 +1,10 @@
+# Compiled Java bytecode
+*.class
+
+# macOS metadata
+.DS_Store
+
+# IDE files
+.idea/
+*.iml
+.vscode/
